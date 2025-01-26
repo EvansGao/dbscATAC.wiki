@@ -31,6 +31,14 @@ To obtain the final super-enhancers, the putative single-cell super-enhancers sh
 perl SE_filterring_by_enhancers.pl
 ```
 #Visualization of single-cell super-enhancers vs. typical enhancers
+Can run::<br />
+```perl
+perl SE_visualization_by_deeptools.pl
+```
+Get the Visualization:<br />
+![example](https://github.com/user-attachments/assets/a9c1d4b7-4549-4c5b-99d1-31886b1702f7)
+
+
 
 
 
