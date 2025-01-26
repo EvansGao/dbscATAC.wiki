@@ -7,4 +7,4 @@ Can run to get all bam files:<br />
 # Preprocess from bam to fragment
 Many tissues may have more than one bam files. For each tissue project, we should integrate multiple bam files into one and then transform it into one fragment file
 Can run:<br />
-    perl SE_bamMerge_to_Fragment.pl
+```perl SE_bamMerge_to_Fragment.pl
