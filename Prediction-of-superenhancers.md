@@ -13,3 +13,8 @@ perl SE_bamMerge_to_Fragment.pl
 # This is a Python example
 def hello_world():
     print("Hello, GitHub!")
+
+```python
+# This is a Python example
+def hello_world():
+    print("good, GitHub!")
