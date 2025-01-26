@@ -12,6 +12,12 @@ Can run:<br />
 ```perl
 perl SE_bamMerge_to_Fragment.pl
 ```
+# Generation of cell type specific fragments
+Onece the whole fragment file was generated from the scATAC-seq raw data and can be split into cell type specific partitions to call SEs:
+```R
+Rscript SE_Fragment_split.R
+```
+
 
 
 
