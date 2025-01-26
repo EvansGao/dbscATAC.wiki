@@ -21,6 +21,7 @@ For each scATAC-seq sample, the large peak matrix was transformed into a gene ac
 Rscript Marker_identify_by_signac.R
 ```
 #Visualization of cell type specific single-cell single-cell gene markers through the module "Search single-cell gene markers" in the home page of our webiste:<br />
+![Example_marker](https://github.com/user-attachments/assets/efcf8518-8907-4aff-94da-e9601cc91b92)
 
 
 
